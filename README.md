@@ -1,4 +1,5 @@
 # procfinder
+![CI](https://github.com/realMNohgee/procfinder/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 Find processes by name, port, or PID. Show CPU%, memory, uptime, and parent PID. Kill signal support. Zero dependencies — uses `ps` and `lsof` via subprocess.
 
